@@ -5,7 +5,7 @@ Week 4 Velocity:
 
 
 ## NORMAN
-adfad
+
 
 ***
 
