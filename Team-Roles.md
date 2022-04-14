@@ -2,4 +2,4 @@
 
 ### Team lead: Tolu
 ### Note takers: Mustafa and Norman
-### Scum Master: Samantha
+### Scrum Master: Samantha
