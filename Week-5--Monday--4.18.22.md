@@ -1,5 +1,5 @@
 ## RETROSPECTIVE:
-Week 4 Velocity:
+Week 4 Velocity: 77 (plus Tolu's)
 
 ***
 
