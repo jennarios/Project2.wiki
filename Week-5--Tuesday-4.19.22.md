@@ -1,20 +1,25 @@
 ## NORMAN
+Yesterday took the exam. 
+Today will keep studying for the exam retake and start new assigned trail. 
 
 
 ***
 
 ## JENNA
-
+Yesterday took the exam. 
+Will work on today's material and catching up from yesterday.
 
 ***
 
 ## MUSTAFA
-
+Yesterday took the exam. 
+Today caught up on yesterday's lecture. 
 
 ***
 
 ## TOLU
-
+Took the exam yesterday and caught up on the lecture. 
+Will focus on the trailhead practice exam for the exam retake.
 
 ***
 
