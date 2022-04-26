@@ -16,7 +16,8 @@ Today will focus on studying for admin cert.
 ***
 
 ## TOLU
-
+Yesterday worked on project 2 and studied for QC. 
+Today will do some trailhead trails and going over material covered, and keep working on project 2. 
 
 ***
 
