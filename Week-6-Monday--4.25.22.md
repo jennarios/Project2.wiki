@@ -22,7 +22,8 @@ Today will work on manifest and study for QC tomorrow.
 ***
 
 ## TOLU
-
+Studied material from last week. 
+Worked on project 2 and studied for QC. 
 
 ***
 
