@@ -1,5 +1,5 @@
 ## RETROSPECTIVE:
-Week 5 Velocity: 
+Week 5 Velocity: 42
 
 ***
 
