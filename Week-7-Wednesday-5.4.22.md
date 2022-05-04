@@ -11,7 +11,8 @@
 ***
 
 ## MUSTAFA
-
+Yesterday worked on triggers for Project 2. Studied for cert exam. 
+Today will work on Project and review for cert exam. 
 
 ***
 
