@@ -1,5 +1,5 @@
 # Retrospective
-## Velocity points for week 9:
+## Velocity points for week 9: 165
 
 ## NORMAN
 Yesterday took practice exam for PD1. 
